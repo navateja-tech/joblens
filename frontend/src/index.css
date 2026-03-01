@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-950 text-slate-100 font-sans antialiased;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-brand-700 rounded-full;
+  }
+}
+
+@layer components {
+
+  /* Glass card */
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300 hover:bg-white/10 hover:border-brand-500/40 hover:shadow-lg hover:shadow-brand-500/10;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-slate-100 to-slate-400;
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl font-semibold text-surface-950 bg-gradient-to-r from-slate-100 to-slate-300 hover:from-white hover:to-slate-200 transition-all duration-200 shadow-lg shadow-white/10 hover:shadow-white/20 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply px-5 py-2.5 rounded-xl font-medium text-slate-300 border border-slate-700 bg-slate-800/60 hover:border-brand-500/50 hover:text-white hover:bg-slate-700/60 transition-all duration-200 active:scale-95;
+  }
+
+  /* Tags & badges */
+  .skill-tag {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-brand-500/20 text-slate-300 border border-brand-500/30;
+  }
+
+  .skill-tag-green {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-surface-800 text-slate-200 border border-surface-700/50;
+  }
+
+  .skill-tag-amber {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-surface-800 text-slate-300 border border-surface-700/50;
+  }
+
+  .skill-tag-red {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-surface-800 text-slate-400 border border-surface-700/50;
+  }
+
+  /* Input field */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl bg-surface-800/80 border border-slate-700 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all duration-200;
+  }
+
+  /* Section title */
+  .section-title {
+    @apply text-xl font-semibold text-slate-100 mb-4 flex items-center gap-2;
+  }
+
+  /* Loading shimmer */
+  .shimmer {
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0.03) 25%,
+        rgba(255, 255, 255, 0.08) 50%,
+        rgba(255, 255, 255, 0.03) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  }
+}

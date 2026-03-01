@@ -1,0 +1,33 @@
+# Prerequisites
+*.pyc
+__pycache__/
+
+# Environments
+venv/
+env/
+.env
+
+# NodeJS
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# SQLite
+*.sqlite3
+
+# Build
+dist/
+build/
+backend/.pytest_cache/
+
+# IDEs
+.idea/
+.vscode/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/

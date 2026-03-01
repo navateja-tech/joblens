@@ -1,0 +1,41 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+sqlalchemy==2.0.27
+asyncpg==0.29.0
+alembic==1.13.1
+pydantic==2.6.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# HTTP & Scraping
+httpx==0.27.0
+playwright==1.42.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# NLP
+spacy==3.7.4
+keybert==0.8.3
+sentence-transformers==2.5.1
+faiss-cpu==1.7.4
+
+# PDF
+pdfplumber==0.10.3
+PyMuPDF==1.23.26
+
+# File upload
+python-multipart==0.0.9
+
+# Redis
+redis==5.0.1
+
+# Background tasks
+apscheduler==3.10.4
+
+# Utilities
+python-jose==3.3.0
+passlib==1.7.4
+slowapi==0.1.9
+
+# AI / Chat
+google-genai==0.6.0
